@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+results/live_*.json
+*.db-journal
+.env

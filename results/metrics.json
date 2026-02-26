@@ -1,0 +1,10 @@
+{
+    "rl_avg_fuel": 26.255173714919593,
+    "rl_avg_carbon": 20.36898727626725,
+    "rl_on_time": 0.0,
+    "baseline_avg_fuel": 4.2206643275184375,
+    "baseline_avg_carbon": 2.9752665705451125,
+    "baseline_on_time": 100.0,
+    "fuel_reduction": -522.0625872504877,
+    "carbon_reduction": -584.6104976918203
+}
